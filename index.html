@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" id="html-root">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurelius Library — Premium Cultural Website Template</title>
+<meta name="description" content="Premium multi-purpose website template for digital libraries, authors & publishers. 10 pages, 4 languages incl. Arabic RTL. One-time $60.">
+<meta property="og:title" content="Aurelius Library — Premium Multi-Purpose Website Template">
+<meta property="og:description" content="A complete 10-page HTML template for digital libraries, publishers, and literary platforms — 4 languages including Arabic RTL, one-time $60.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aurelius Library — Premium Multi-Purpose Website Template">
+<meta name="twitter:description" content="A complete 10-page HTML template for digital libraries, publishers, and literary platforms — 4 languages including Arabic RTL, one-time $60.">
+
+<!-- ============================================================
+     THIS IS A MARKETING / SALES PAGE for the Aurelius Library
+     template product itself (e.g. for ThemeForest, Gumroad, or a
+     personal portfolio listing). It is a SEPARATE, self-contained
+     file — it is NOT part of the template package delivered to
+     customers, and should not be placed inside that package.
+     ============================================================ -->
+
+<link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   DESIGN TOKENS — matches the Aurelius Library product palette
+   ============================================================ */
+:root {
+  --color-paper: #F4EEDF;
+  --color-paper-deep: #EAE1CB;
+  --color-espresso: #2B1D14;
+  --color-espresso-deep: #1C120C;
+  --color-wood: #4A3524;
+  --color-gold: #C9A227;
+  --color-gold-light: #E9C766;
+  --color-gold-deep: #9B7A24;
+  --color-ivy: #5C6B47;
+  --color-ink: #241609;
+  --color-cream-text: #EDE4D3;
+  --color-cream-text-soft: #C9BBA0;
+
+  --font-display: 'Cinzel', Georgia, serif;
+  --font-serif: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Crimson Text', Georgia, serif;
+  --font-card: 'Libre Baskerville', Georgia, serif;
+
+  --space-xs: 0.75rem; --space-sm: 1rem; --space-md: 1.5rem;
+  --space-lg: 2.5rem; --space-xl: 4rem; --space-2xl: 6rem;
+  --shadow-soft: 0 8px 24px rgba(28,18,12,0.14);
+  --shadow-lift: 0 16px 40px rgba(28,18,12,0.22);
+  --ease: cubic-bezier(0.4,0,0.2,1);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--color-paper); color: var(--color-ink);
+  font-family: var(--font-body); line-height: 1.7; -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+h1,h2,h3 { font-family: var(--font-display); line-height: 1.15; margin: 0 0 var(--space-sm); }
+h4 { font-family: var(--font-card); margin: 0 0 var(--space-xs); }
+p { margin: 0 0 var(--space-sm); }
+a { color: inherit; text-decoration: none; }
+.container { max-width: 1200px; margin-inline: auto; padding-inline: var(--space-md); }
+.section { padding-block: var(--space-2xl); }
+.eyebrow {
+  display: inline-flex; align-items: center; gap: var(--space-xs);
+  font-family: var(--font-card); font-size: 0.8rem; text-transform: uppercase;
+  letter-spacing: 0.14em; color: var(--color-gold-deep); margin-bottom: var(--space-sm);
+}
+.eyebrow::before { content:''; width: 22px; height: 1px; background: var(--color-gold); }
+[dir="rtl"] .eyebrow::before { order: 2; }
+.text-center { text-align: center; }
+.lede { font-family: var(--font-serif); font-size: 1.15rem; color: #4B3B2C; }
+
+/* ---------- buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5em;
+  padding: 0.9em 1.9em; font-family: var(--font-card); font-size: 0.9rem;
+  text-transform: uppercase; letter-spacing: 0.1em; border-radius: 3px;
+  border: 1px solid transparent; transition: all 300ms var(--ease); cursor: pointer;
+}
+.btn--primary { background: var(--color-gold); color: var(--color-espresso-deep); }
+.btn--primary:hover { background: var(--color-gold-light); transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+.btn--outline { border-color: var(--color-gold); color: var(--color-gold); }
+.btn--outline:hover { background: var(--color-gold); color: var(--color-espresso-deep); }
+.btn--outline.on-dark { color: var(--color-cream-text); border-color: var(--color-cream-text-soft); }
+.btn--outline.on-dark:hover { background: var(--color-gold); border-color: var(--color-gold); color: var(--color-espresso-deep); }
+
+/* ---------- nav ---------- */
+.nav { position: sticky; top: 0; z-index: 100; background: rgba(28,18,12,0.94); backdrop-filter: blur(6px); border-bottom: 1px solid rgba(201,162,39,0.25); }
+.nav__inner { display: flex; align-items: center; justify-content: space-between; padding-block: var(--space-sm); gap: var(--space-md); }
+.nav__brand { display: flex; align-items: center; gap: 0.5em; font-family: var(--font-display); color: var(--color-cream-text); font-size: 1.1rem; }
+.nav__brand img { height: 34px; width: 34px; }
+.nav__links { display: flex; align-items: center; gap: var(--space-md); list-style: none; margin: 0; padding: 0; }
+.nav__links a { font-family: var(--font-card); font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-cream-text-soft); transition: color 200ms; }
+.nav__links a:hover { color: var(--color-gold-light); }
+.nav__right { display: flex; align-items: center; gap: var(--space-sm); }
+.lang-toggle { display: flex; gap: 0.4em; font-family: var(--font-card); font-size: 0.78rem; }
+.lang-toggle button { background: none; border: 1px solid rgba(201,162,39,0.4); color: var(--color-cream-text-soft); padding: 0.3em 0.7em; border-radius: 3px; cursor: pointer; }
+.lang-toggle button.is-active { background: var(--color-gold); color: var(--color-espresso-deep); border-color: var(--color-gold); }
+@media (max-width: 860px) { .nav__links { display: none; } }
+
+/* Reserved for a future "My Templates" portfolio link — hidden until
+   more than one template exists to show. Un-hide by removing
+   style="display:none" from #nav-my-templates when ready. */
+#nav-my-templates { display: none; }
+
+/* ---------- hero ---------- */
+.hero { background: var(--color-espresso); color: var(--color-cream-text); padding-block: var(--space-2xl); position: relative; overflow: hidden; }
+.hero__grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: var(--space-2xl); align-items: center; }
+.hero h1 { font-size: clamp(2.4rem, 4.5vw, 4rem); color: var(--color-cream-text); }
+.hero .lede { color: var(--color-cream-text-soft); max-width: 46ch; }
+.hero__cta { display: flex; gap: var(--space-sm); flex-wrap: wrap; margin-top: var(--space-lg); }
+.hero__stats { display: flex; gap: var(--space-lg); margin-top: var(--space-xl); flex-wrap: wrap; }
+.hero__stat b { display: block; font-family: var(--font-display); color: var(--color-gold); font-size: 1.5rem; }
+.hero__stat span { font-family: var(--font-card); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--color-cream-text-soft); }
+.hero__preview { border-radius: 4px; overflow: hidden; box-shadow: var(--shadow-lift); border: 1px solid rgba(201,162,39,0.3); transform: rotate(-1.5deg); }
+@media (max-width: 900px) { .hero__grid { grid-template-columns: 1fr; } .hero__preview { transform: none; order: -1; } }
+
+/* ---------- features ---------- */
+.grid { display: grid; gap: var(--space-lg); }
+.grid--4 { grid-template-columns: repeat(4, 1fr); }
+.grid--3 { grid-template-columns: repeat(3, 1fr); }
+.grid--2 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 980px) { .grid--4, .grid--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .grid--4, .grid--3, .grid--2 { grid-template-columns: 1fr; } }
+
+.feature-card { padding: var(--space-lg); border: 1px solid rgba(43,29,20,0.12); background: #fff; transition: all 300ms var(--ease); }
+.feature-card:hover { border-color: var(--color-gold); transform: translateY(-4px); box-shadow: var(--shadow-soft); }
+.feature-card__icon { width: 42px; height: 42px; border-radius: 50%; background: var(--color-paper-deep); display: flex; align-items: center; justify-content: center; margin-bottom: var(--space-sm); font-size: 1.2rem; color: var(--color-gold-deep); }
+.feature-card p { color: #5c4d3c; font-size: 0.95rem; margin: 0; }
+
+.section--dark { background: var(--color-espresso); color: var(--color-cream-text); }
+.section--dark .lede { color: var(--color-cream-text-soft); }
+.section--surface { background: var(--color-paper-deep); }
+
+/* ---------- screenshots ---------- */
+.shot { overflow: hidden; border-radius: 4px; box-shadow: var(--shadow-soft); border: 1px solid rgba(43,29,20,0.12); }
+.shot img { transition: transform 500ms var(--ease); }
+.shot:hover img { transform: scale(1.05); }
+
+/* ---------- pages checklist ---------- */
+.checklist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-sm); }
+@media (max-width: 620px) { .checklist { grid-template-columns: 1fr; } }
+.checklist li { display: flex; align-items: center; gap: 0.6em; font-family: var(--font-card); }
+.checklist li::before { content: '✓'; color: var(--color-gold); font-weight: 700; }
+
+/* ---------- pricing ---------- */
+.pricing-box { background: var(--color-espresso); color: var(--color-cream-text); padding: var(--space-2xl) var(--space-lg); text-align: center; border-radius: 6px; }
+.pricing-box h2 { color: var(--color-cream-text); }
+
+/* ---------- FAQ ---------- */
+.faq-item { border-bottom: 1px solid rgba(43,29,20,0.15); padding-block: var(--space-md); }
+.faq-item summary { font-family: var(--font-card); cursor: pointer; font-size: 1.05rem; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before { content: '+ '; color: var(--color-gold-deep); }
+.faq-item[open] summary::before { content: '– '; }
+.faq-item p { margin-top: var(--space-sm); color: #5c4d3c; }
+
+/* ---------- footer ---------- */
+.footer { background: var(--color-espresso-deep); color: var(--color-cream-text-soft); padding-block: var(--space-xl) var(--space-md); text-align: center; }
+.footer img { height: 40px; width: 40px; margin-inline: auto var(--space-xs); }
+.footer__brand { display: flex; align-items: center; justify-content: center; gap: 0.5em; font-family: var(--font-display); color: var(--color-cream-text); font-size: 1.2rem; margin-bottom: var(--space-sm); }
+.footer__links { display: flex; justify-content: center; gap: var(--space-md); margin-bottom: var(--space-md); font-family: var(--font-card); font-size: 0.85rem; }
+.footer__links a:hover { color: var(--color-gold-light); }
+.footer small { font-size: 0.78rem; opacity: 0.7; }
+
+[data-reveal] { opacity: 0; transform: translateY(20px); transition: opacity 600ms var(--ease), transform 600ms var(--ease); }
+[data-reveal].is-visible { opacity: 1; transform: translateY(0); }
+
+[dir="rtl"] body { font-family: 'Cairo', var(--font-body); }
+[dir="rtl"] .eyebrow { flex-direction: row-reverse; }
+
+/* ---------- problem list ---------- */
+.problem-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--space-sm); }
+.problem-list li { display: flex; align-items: flex-start; gap: 0.7em; font-family: var(--font-serif); font-size: 1.05rem; color: #4B3B2C; }
+.problem-list li::before { content: '✕'; color: #a8493a; font-weight: 700; flex-shrink: 0; margin-top: 0.15em; }
+
+/* ---------- comparison ---------- */
+.compare-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); }
+@media (max-width: 780px) { .compare-grid { grid-template-columns: 1fr; } }
+.compare-col { padding: var(--space-lg); border-radius: 6px; }
+.compare-col--scratch { background: #fff; border: 1px solid rgba(43,29,20,0.12); }
+.compare-col--template { background: var(--color-espresso); color: var(--color-cream-text); }
+.compare-col h3 { font-size: 1.2rem; }
+.compare-col--template h3 { color: var(--color-gold-light); }
+.compare-col ul { list-style: none; margin: var(--space-sm) 0 0; padding: 0; display: grid; gap: 0.7em; }
+.compare-col--scratch li { display: flex; gap: 0.6em; font-family: var(--font-serif); }
+.compare-col--scratch li::before { content: '✕'; color: #a8493a; }
+.compare-col--template li { display: flex; gap: 0.6em; font-family: var(--font-serif); color: var(--color-cream-text-soft); }
+.compare-col--template li::before { content: '✓'; color: var(--color-gold); }
+
+/* ---------- use cases ---------- */
+.use-case-card { padding: var(--space-lg); background: var(--color-paper-deep); border-radius: 4px; }
+.use-case-card h4 { color: var(--color-gold-deep); }
+.use-case-card p { color: #5c4d3c; font-size: 0.95rem; margin: 0; }
+
+/* ---------- customization tags ---------- */
+.custom-tags { display: flex; flex-wrap: wrap; gap: 0.6em; }
+.custom-tags span { font-family: var(--font-card); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; padding: 0.5em 1em; border: 1px solid var(--color-gold-deep); color: var(--color-gold-deep); border-radius: 20px; }
+
+/* ---------- SEO note box ---------- */
+.note-box { border-left: 3px solid var(--color-gold); padding: var(--space-sm) var(--space-md); background: var(--color-paper-deep); font-size: 0.9rem; color: #5c4d3c; }
+[dir="rtl"] .note-box { border-left: none; border-right: 3px solid var(--color-gold); }
+
+.final-cta { text-align: center; }
+.final-cta__price { font-family: var(--font-display); font-size: 3rem; color: var(--color-gold); margin: var(--space-sm) 0; }
+
+/* ---------- video demo ---------- */
+.video-frame {
+  margin-top: var(--space-lg);
+  border-radius: 6px; overflow: hidden;
+  box-shadow: var(--shadow-lift);
+  border: 1px solid rgba(201,162,39,0.3);
+}
+.video-frame video { width: 100%; aspect-ratio: 16 / 9; background: var(--color-espresso-deep); display: block; }
+.video-frame .caption { padding: var(--space-sm); margin: 0; color: var(--color-cream-text-soft); background: var(--color-espresso-deep); }
+.video-frame .caption.is-hidden { display: none; }
+</style>
+</head>
+<body>
+
+<!-- ============================== NAV ============================== -->
+<nav class="nav">
+  <div class="container nav__inner">
+    <a href="#top" class="nav__brand"><img src="images/logo.svg" alt="Aurelius Library"><span>Aurelius Library</span></a>
+    <ul class="nav__links">
+      <li><a href="#features" data-i18n="nav.features">Features</a></li>
+      <li><a href="#screenshots" data-i18n="nav.screenshots">Screenshots</a></li>
+      <li><a href="#pages" data-i18n="nav.pages">Pages</a></li>
+      <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+      <!-- Reserved for future use — a portfolio link to other templates.
+           Currently hidden (see #nav-my-templates rule above). -->
+      <li id="nav-my-templates"><a href="#" data-i18n="nav.myTemplates">My Templates</a></li>
+    </ul>
+    <div class="nav__right">
+      <div class="lang-toggle">
+        <button data-lang="en" class="is-active">EN</button>
+        <button data-lang="ar">AR</button>
+      </div>
+      <a href="https://shhabster4.gumroad.com/l/xxwdob?wanted=true" class="btn btn--primary" data-i18n="nav.buyNow">Buy Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================== HERO ============================== -->
+<header class="hero" id="top">
+  <div class="container hero__grid">
+    <div>
+      <p class="eyebrow" data-i18n="hero.eyebrow">Premium Multi-Purpose Cultural &amp; Literary HTML Template</p>
+      <h1>Aurelius Library</h1>
+      <p class="lede" data-i18n="hero.lede">A dark-academia inspired template for digital libraries, literary journals, cultural platforms, and publishing houses — fully multilingual, RTL-ready, and built without any framework.</p>
+      <div class="hero__cta">
+        <a href="https://shhab-web.github.io/aurelius-library1/" target="_blank" rel="noopener" class="btn btn--outline on-dark" data-i18n="hero.livePreview">Live Preview</a>
+        <a href="https://shhabster4.gumroad.com/l/xxwdob?wanted=true" class="btn btn--primary" data-i18n="hero.buyNow">Buy Now</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat"><b>10</b><span data-i18n="hero.stat1">Pages</span></div>
+        <div class="hero__stat"><b>4</b><span data-i18n="hero.stat2">Languages</span></div>
+        <div class="hero__stat"><b>100%</b><span data-i18n="hero.stat3">RTL Ready</span></div>
+        <div class="hero__stat"><b>0</b><span data-i18n="hero.stat4">Dependencies</span></div>
+      </div>
+    </div>
+    <div class="hero__preview" data-reveal>
+      <img src="images/screenshot-hero-arabic.jpg" alt="Aurelius Library — Arabic homepage preview">
+    </div>
+  </div>
+</header>
+
+<!-- ============================== VIDEO DEMO ============================== -->
+<!-- VIDEO SLOT: drop your walkthrough/demo video file into videos/demo.mp4
+     (same filename as below) and it will appear here automatically.
+     Recommended: MP4, H.264, under ~30MB, 16:9 ratio, 60–90 seconds.
+     poster="images/screenshot-hero-arabic.jpg" is the thumbnail shown
+     before the video plays — swap it for any screenshot you prefer. -->
+<section class="section section--dark" id="video-demo">
+  <div class="container" style="max-width:900px; text-align:center;" data-reveal>
+    <p class="eyebrow" style="justify-content:center;" data-i18n="video.eyebrow">See It In Action</p>
+    <h2 data-i18n="video.title">Watch the Template Walkthrough</h2>
+    <div class="video-frame">
+      <video id="demo-video" controls preload="metadata" poster="images/screenshot-hero-arabic.jpg">
+        <source src="videos/demo.mp4" type="video/mp4">
+      </video>
+      <p id="video-fallback" class="caption" data-i18n="video.fallback">Video coming soon — add your file to videos/demo.mp4.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== INTRO / VALUE PROPOSITION ============================== -->
+<section class="section">
+  <div class="container" style="max-width:800px; text-align:center;" data-reveal>
+    <p class="eyebrow" style="justify-content:center;" data-i18n="intro.eyebrow">Not Just a Nice-Looking Homepage</p>
+    <h2 data-i18n="intro.title">A Finished Content System, Not a Blank Theme</h2>
+    <p class="lede" data-i18n="intro.body">Most templates give you a homepage and a handful of generic sections, then leave the real thinking to you. Aurelius Library gives you a finished content model built specifically for books, authors, and editorial writing — a warm, archival design language, four working languages, and every page already structured and cross-linked. You're not buying a good-looking UI. You're buying a professional starting point that would otherwise take days to plan and build from zero.</p>
+  </div>
+</section>
+
+<!-- ============================== THE PROBLEM ============================== -->
+<section class="section section--surface">
+  <div class="container grid grid--2" style="align-items:center;">
+    <div data-reveal>
+      <p class="eyebrow" data-i18n="problem.eyebrow">Before Aurelius Library</p>
+      <h2 data-i18n="problem.title">Starting a Literary Website From Scratch Usually Means</h2>
+    </div>
+    <ul class="problem-list" data-reveal>
+      <li data-i18n="problem.p1">A blank page, with no clear idea what a books, authors, or book-details page should contain</li>
+      <li data-i18n="problem.p2">Hours spent just deciding how many sections a homepage needs, and in what order</li>
+      <li data-i18n="problem.p3">Rebuilding the same card and button styles slightly differently on every page</li>
+      <li data-i18n="problem.p4">Responsive bugs that only show up after the desktop version looks "done"</li>
+      <li data-i18n="problem.p5">A site that ends up looking generic — built from the same sections everyone starts with</li>
+      <li data-i18n="problem.p6">No real plan for a second language, so Arabic or RTL becomes a rebuild, not a toggle</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== FEATURES ============================== -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="text-center" data-reveal>
+      <p class="eyebrow" style="justify-content:center;" data-i18n="features.eyebrow">Why Aurelius Library</p>
+      <h2 data-i18n="features.title">Built for Cultural &amp; Literary Brands</h2>
+      <p class="lede" style="max-width:60ch; margin-inline:auto;" data-i18n="features.lede">Every feature was designed around one goal: making a premium reading and publishing experience, not a generic business template.</p>
+    </div>
+    <div class="grid grid--4" style="margin-top:var(--space-xl);">
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">🌐</div>
+        <h4 data-i18n="features.f1.title">Multi-Language &amp; Full RTL</h4>
+        <p data-i18n="features.f1.body">English, Arabic, French, and Chinese built in — with instant switching and no page reload.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">📖</div>
+        <h4 data-i18n="features.f2.title">Reusable Book Details System</h4>
+        <p data-i18n="features.f2.body">One template page and one data file power unlimited books — no HTML editing required.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">🕯️</div>
+        <h4 data-i18n="features.f3.title">Dark Academia Identity</h4>
+        <p data-i18n="features.f3.body">A warm, elegant, editorial design language — not another generic SaaS look.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">✨</div>
+        <h4 data-i18n="features.f4.title">Premium Micro-Interactions</h4>
+        <p data-i18n="features.f4.body">Hover lifts, scroll reveals, animated counters, and soft glows throughout.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">📚</div>
+        <h4 data-i18n="features.f5.title">Fully Documented</h4>
+        <p data-i18n="features.f5.body">Eight beginner-friendly guides, including a dedicated book-editing walkthrough.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">⚙️</div>
+        <h4 data-i18n="features.f6.title">Zero Dependencies</h4>
+        <p data-i18n="features.f6.body">Pure HTML, CSS, and JavaScript. No build step, no framework, no npm install.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">🔍</div>
+        <h4 data-i18n="features.f7.title">SEO Ready</h4>
+        <p data-i18n="features.f7.body">Semantic HTML5, Open Graph tags, and Schema.org structured data included.</p>
+      </div>
+      <div class="feature-card" data-reveal>
+        <div class="feature-card__icon">📱</div>
+        <h4 data-i18n="features.f8.title">Fully Responsive</h4>
+        <p data-i18n="features.f8.body">Looks and works beautifully from mobile to widescreen desktop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SCREENSHOTS ============================== -->
+<section class="section section--surface" id="screenshots">
+  <div class="container">
+    <div class="text-center" data-reveal>
+      <p class="eyebrow" style="justify-content:center;" data-i18n="shots.eyebrow">A Closer Look</p>
+      <h2 data-i18n="shots.title">Screenshots</h2>
+    </div>
+    <div class="grid grid--3" style="margin-top:var(--space-xl);">
+      <div class="shot" data-reveal><img src="images/screenshot-about.jpg" alt="About page"></div>
+      <div class="shot" data-reveal><img src="images/screenshot-journal-featured.jpg" alt="Journal featured story"></div>
+      <div class="shot" data-reveal><img src="images/screenshot-journal-picks.jpg" alt="Journal editor's picks"></div>
+      <div class="shot" data-reveal><img src="images/screenshot-book-details.jpg" alt="Book details page"></div>
+      <div class="shot" data-reveal><img src="images/screenshot-hero-arabic.jpg" alt="Arabic RTL homepage"></div>
+      <div class="shot flex-center" data-reveal style="display:flex; align-items:center; justify-content:center; background:var(--color-espresso); color:var(--color-cream-text-soft); font-family:var(--font-card); text-align:center; padding:var(--space-lg);">
+        <a href="https://shhab-web.github.io/aurelius-library1/" target="_blank" rel="noopener" class="btn btn--outline on-dark" data-i18n="shots.viewLive">View Full Live Demo →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== USE CASES ============================== -->
+<section class="section">
+  <div class="container">
+    <div class="text-center" data-reveal>
+      <p class="eyebrow" style="justify-content:center;" data-i18n="usecases.eyebrow">Who It's Built For</p>
+      <h2 data-i18n="usecases.title">Use Cases</h2>
+    </div>
+    <div class="grid grid--3" style="margin-top:var(--space-xl);">
+      <div class="use-case-card" data-reveal>
+        <h4 data-i18n="usecases.u1.title">Independent Publisher</h4>
+        <p data-i18n="usecases.u1.body">Present your catalog with real book profiles — cover, description, format, and reviews — instead of a flat product list.</p>
+      </div>
+      <div class="use-case-card" data-reveal>
+        <h4 data-i18n="usecases.u2.title">Author or Writer</h4>
+        <p data-i18n="usecases.u2.body">Combine an About page, a bibliography via the Books grid, and a Journal for essays, all in one coherent site.</p>
+      </div>
+      <div class="use-case-card" data-reveal>
+        <h4 data-i18n="usecases.u3.title">Digital or Community Library</h4>
+        <p data-i18n="usecases.u3.body">Use enhanced book cards — badges, ratings, bookmarking — to present a browsable collection.</p>
+      </div>
+      <div class="use-case-card" data-reveal>
+        <h4 data-i18n="usecases.u4.title">Literary Magazine</h4>
+        <p data-i18n="usecases.u4.body">An Editor's Picks band, category filters, and author bylines — built for editorial content, not repurposed blog cards.</p>
+      </div>
+      <div class="use-case-card" data-reveal>
+        <h4 data-i18n="usecases.u5.title">Book Club or Reading Community</h4>
+        <p data-i18n="usecases.u5.body">An Events page ready for reading sessions and author meetups, alongside a book catalog members can browse.</p>
+      </div>
+      <div class="use-case-card" data-reveal>
+        <h4 data-i18n="usecases.u6.title">Bilingual / Arabic Audience</h4>
+        <p data-i18n="usecases.u6.body">Any of the above, for a market that needs a genuinely native right-to-left Arabic experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== WHAT'S INCLUDED ============================== -->
+<section class="section section--surface" id="pages">
+  <div class="container grid grid--2" style="align-items:center;">
+    <div data-reveal>
+      <p class="eyebrow" data-i18n="pages.eyebrow">What's Inside</p>
+      <h2 data-i18n="pages.title">10 Fully-Built Pages</h2>
+      <p class="lede" data-i18n="pages.lede">Every page is production-ready, cross-linked, and translated — not a placeholder.</p>
+    </div>
+    <ul class="checklist" data-reveal>
+      <li data-i18n="pages.p1">Home</li>
+      <li data-i18n="pages.p2">About</li>
+      <li data-i18n="pages.p3">Books (Grid + Filters)</li>
+      <li data-i18n="pages.p4">Book Details (Reusable)</li>
+      <li data-i18n="pages.p5">Authors</li>
+      <li data-i18n="pages.p6">Library</li>
+      <li data-i18n="pages.p7">Journal</li>
+      <li data-i18n="pages.p8">Events</li>
+      <li data-i18n="pages.p9">Contact</li>
+      <li data-i18n="pages.p10">404</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================== WHY START FROM SCRATCH ============================== -->
+<section class="section">
+  <div class="container">
+    <div class="text-center" data-reveal>
+      <p class="eyebrow" style="justify-content:center;" data-i18n="compare.eyebrow">The Real Difference</p>
+      <h2 data-i18n="compare.title">Why Start From Scratch?</h2>
+    </div>
+    <div class="compare-grid" style="margin-top:var(--space-xl);" data-reveal>
+      <div class="compare-col compare-col--scratch">
+        <h3 data-i18n="compare.scratchTitle">Building From Scratch</h3>
+        <ul>
+          <li data-i18n="compare.s1">Start from a blank page with no structure</li>
+          <li data-i18n="compare.s2">Spend time deciding what sections you even need</li>
+          <li data-i18n="compare.s3">Design and build every card and button yourself</li>
+          <li data-i18n="compare.s4">Test and fix responsive behavior page by page</li>
+          <li data-i18n="compare.s5">Build multi-language support as a late, separate project</li>
+          <li data-i18n="compare.s6">Keep visual consistency manually across every new page</li>
+        </ul>
+      </div>
+      <div class="compare-col compare-col--template">
+        <h3 data-i18n="compare.templateTitle">Starting With Aurelius Library</h3>
+        <ul>
+          <li data-i18n="compare.t1">A complete content structure already in place</li>
+          <li data-i18n="compare.t2">Ten pages already built and cross-linked</li>
+          <li data-i18n="compare.t3">One coherent visual system applied everywhere</li>
+          <li data-i18n="compare.t4">Responsive behavior already handled at every breakpoint</li>
+          <li data-i18n="compare.t5">Four languages, including Arabic RTL, wired in from day one</li>
+          <li data-i18n="compare.t6">Faster to customize, faster to launch</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CUSTOMIZATION ============================== -->
+<section class="section section--surface">
+  <div class="container grid grid--2" style="align-items:center;">
+    <div data-reveal>
+      <p class="eyebrow" data-i18n="custom.eyebrow">Make It Yours</p>
+      <h2 data-i18n="custom.title">Built to Be Customized</h2>
+      <p class="lede" data-i18n="custom.body">You don't have to start from scratch. Customize the foundation around your own brand — text, images, and colors are all controlled from clearly organized files, not scattered across the code.</p>
+    </div>
+    <div class="custom-tags" data-reveal>
+      <span data-i18n="custom.tag1">Text</span>
+      <span data-i18n="custom.tag2">Images</span>
+      <span data-i18n="custom.tag3">Colors</span>
+      <span data-i18n="custom.tag4">Typography</span>
+      <span data-i18n="custom.tag5">Branding</span>
+      <span data-i18n="custom.tag6">Sections</span>
+      <span data-i18n="custom.tag7">CTAs</span>
+      <span data-i18n="custom.tag8">Book Content</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== SEO ============================== -->
+<section class="section">
+  <div class="container" style="max-width:800px;">
+    <div class="text-center" data-reveal>
+      <p class="eyebrow" style="justify-content:center;" data-i18n="seo.eyebrow">Search-Friendly Foundations</p>
+      <h2 data-i18n="seo.title">Built With SEO Basics Already in Place</h2>
+    </div>
+    <ul class="checklist" data-reveal style="margin-top:var(--space-lg);">
+      <li data-i18n="seo.s1">Semantic HTML5 structure</li>
+      <li data-i18n="seo.s2">Logical heading hierarchy on every page</li>
+      <li data-i18n="seo.s3">Meta title &amp; description tags, ready to customize</li>
+      <li data-i18n="seo.s4">Open Graph tags and Schema.org structured data</li>
+      <li data-i18n="seo.s5">Clean, readable URL structure</li>
+      <li data-i18n="seo.s6">Fully responsive layout</li>
+    </ul>
+    <p class="note-box" style="margin-top:var(--space-lg);" data-reveal data-i18n="seo.note">Important: this template gives you a technically sound starting point — it does not and cannot guarantee search rankings, which depend on your content, backlinks, and ongoing SEO work.</p>
+  </div>
+</section>
+
+<!-- ============================== BUY ============================== -->
+<section class="section section--dark" id="buy">
+  <div class="container">
+    <div class="pricing-box" data-reveal>
+      <p class="eyebrow" style="justify-content:center;" data-i18n="buy.eyebrow">Get Started Today</p>
+      <h2 data-i18n="buy.title">Own Aurelius Library</h2>
+      <p class="lede" style="max-width:50ch; margin-inline:auto; color:var(--color-cream-text-soft);" data-i18n="buy.lede">A single purchase, lifetime use on your project, full source files, and every future update.</p>
+      <!-- Replace this href with your real marketplace / Gumroad checkout link -->
+      <a href="#" class="btn btn--primary" style="margin-top:var(--space-md);" data-i18n="buy.cta">Buy Now</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FAQ ============================== -->
+<section class="section" id="faq">
+  <div class="container" style="max-width:760px;">
+    <div class="text-center" data-reveal>
+      <p class="eyebrow" style="justify-content:center;" data-i18n="faq.eyebrow">Common Questions</p>
+      <h2 data-i18n="faq.title">FAQ</h2>
+    </div>
+    <div style="margin-top:var(--space-lg);" data-reveal>
+      <details class="faq-item" open>
+        <summary data-i18n="faq.q1">What is included with my purchase?</summary>
+        <p data-i18n="faq.a1">The complete Aurelius Library template: all 10 pages, full source code (HTML/CSS/JS), the book/author/translation data files, the SVG logo, and eight documentation guides.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q2">Is it responsive?</summary>
+        <p data-i18n="faq.a2">Yes. Every page is built to adjust across desktop, tablet, and mobile screen sizes.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q3">Can I customize it?</summary>
+        <p data-i18n="faq.a3">Yes. Colors, fonts, text, images, and content sections are all designed to be edited — see the included documentation for exactly where each is controlled.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q4">Can I use it for my author or personal site?</summary>
+        <p data-i18n="faq.a4">Yes — the About, Books, and Journal pages together work well as a personal literary site.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q5">Can I use it for a business (publisher, library, bookstore) website?</summary>
+        <p data-i18n="faq.a5">Yes, within the terms of the license tier you purchase — see the included LICENSE.txt for full terms.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q6">Is it SEO-friendly?</summary>
+        <p data-i18n="faq.a6">It's built with SEO-friendly foundations (semantic HTML, meta tags, structured data). It does not guarantee search rankings, which depend on many factors beyond the template itself.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q7">Do I need coding knowledge to use it?</summary>
+        <p data-i18n="faq.a7">Basic HTML/CSS familiarity is recommended for advanced changes, but text, images, colors, and book content are editable through documented data files without deep coding knowledge.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q8">Can I change the colors and fonts?</summary>
+        <p data-i18n="faq.a8">Yes — both are controlled centrally (a single CSS variables file for color, a single typography file for fonts), so changes apply site-wide.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q9">Is this a one-time purchase, or a subscription?</summary>
+        <p data-i18n="faq.a9">One-time purchase. $60, paid once — no recurring fee.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq.q10">Is the contact form connected to an email service?</summary>
+        <p data-i18n="faq.a10">No — it validates input in the browser but requires you to connect it to a form backend (such as Formspree or Netlify Forms) to actually receive submissions.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FINAL CTA ============================== -->
+<section class="section section--dark">
+  <div class="container final-cta" data-reveal>
+    <p class="eyebrow" style="justify-content:center;" data-i18n="finalcta.eyebrow">Ready When You Are</p>
+    <h2 data-i18n="finalcta.title">Stop Rebuilding the Same Structure From Scratch</h2>
+    <p class="lede" style="max-width:56ch; margin-inline:auto; color:var(--color-cream-text-soft);" data-i18n="finalcta.body">Ten finished pages, a real book-and-author content system, four built-in languages with genuine Arabic RTL support, and a distinct editorial design — ready to customize around your own project today.</p>
+    <div class="final-cta__price">$60</div>
+    <p class="caption" style="color:var(--color-cream-text-soft);" data-i18n="finalcta.note">One-time payment. No subscription.</p>
+    <a href="https://shhabster4.gumroad.com/l/xxwdob?wanted=true" class="btn btn--primary" style="margin-top:var(--space-md);" data-i18n="finalcta.cta">Get the Template — $60</a>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__brand"><img src="images/logo.svg" alt=""><span>Aurelius Library</span></div>
+    <div class="footer__links">
+      <a href="https://shhab-web.github.io/aurelius-library1/" target="_blank" rel="noopener" data-i18n="footer.livePreview">Live Preview</a>
+      <a href="#faq" data-i18n="footer.faq">FAQ</a>
+      <a href="https://shhabster4.gumroad.com/l/xxwdob?wanted=true" data-i18n="footer.buy">Buy Now</a>
+    </div>
+    <small data-i18n="footer.rights">© 2026 Aurelius Library. All rights reserved.</small>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   Minimal bilingual (EN/AR) i18n — self-contained for this
+   standalone sales page. Independent from the main template's
+   translation system.
+   ============================================================ */
+const SALES_I18N = {
+  en: {
+    nav: { features:"Features", screenshots:"Screenshots", pages:"Pages", faq:"FAQ", myTemplates:"My Templates", buyNow:"Buy Now" },
+    hero: {
+      eyebrow: "Premium Multi-Purpose Cultural & Literary HTML Template",
+      lede: "A dark-academia inspired template for digital libraries, literary journals, cultural platforms, and publishing houses — fully multilingual, RTL-ready, and built without any framework.",
+      livePreview: "Live Preview", buyNow: "Buy Now",
+      stat1:"Pages", stat2:"Languages", stat3:"RTL Ready", stat4:"Dependencies"
+    },
+    features: {
+      eyebrow:"Why Aurelius Library", title:"Built for Cultural & Literary Brands",
+      lede:"Every feature was designed around one goal: making a premium reading and publishing experience, not a generic business template.",
+      f1:{title:"Multi-Language & Full RTL", body:"English, Arabic, French, and Chinese built in — with instant switching and no page reload."},
+      f2:{title:"Reusable Book Details System", body:"One template page and one data file power unlimited books — no HTML editing required."},
+      f3:{title:"Dark Academia Identity", body:"A warm, elegant, editorial design language — not another generic SaaS look."},
+      f4:{title:"Premium Micro-Interactions", body:"Hover lifts, scroll reveals, animated counters, and soft glows throughout."},
+      f5:{title:"Fully Documented", body:"Eight beginner-friendly guides, including a dedicated book-editing walkthrough."},
+      f6:{title:"Zero Dependencies", body:"Pure HTML, CSS, and JavaScript. No build step, no framework, no npm install."},
+      f7:{title:"SEO Ready", body:"Semantic HTML5, Open Graph tags, and Schema.org structured data included."},
+      f8:{title:"Fully Responsive", body:"Looks and works beautifully from mobile to widescreen desktop."}
+    },
+    shots: { eyebrow:"A Closer Look", title:"Screenshots", viewLive:"View Full Live Demo →" },
+    pages: {
+      eyebrow:"What's Inside", title:"10 Fully-Built Pages",
+      lede:"Every page is production-ready, cross-linked, and translated — not a placeholder.",
+      p1:"Home", p2:"About", p3:"Books (Grid + Filters)", p4:"Book Details (Reusable)",
+      p5:"Authors", p6:"Library", p7:"Journal", p8:"Events", p9:"Contact", p10:"404"
+    },
+    buy: {
+      eyebrow:"Get Started Today", title:"Own Aurelius Library",
+      lede:"A single purchase, lifetime use on your project, full source files, and every future update.",
+      cta:"Buy Now"
+    },
+    faq: {
+      eyebrow:"Common Questions", title:"FAQ",
+      q1:"What is included with my purchase?", a1:"The complete Aurelius Library template: all 10 pages, full source code (HTML/CSS/JS), the book/author/translation data files, the SVG logo, and eight documentation guides.",
+      q2:"Is it responsive?", a2:"Yes. Every page is built to adjust across desktop, tablet, and mobile screen sizes.",
+      q3:"Can I customize it?", a3:"Yes. Colors, fonts, text, images, and content sections are all designed to be edited — see the included documentation for exactly where each is controlled.",
+      q4:"Can I use it for my author or personal site?", a4:"Yes — the About, Books, and Journal pages together work well as a personal literary site.",
+      q5:"Can I use it for a business (publisher, library, bookstore) website?", a5:"Yes, within the terms of the license tier you purchase — see the included LICENSE.txt for full terms.",
+      q6:"Is it SEO-friendly?", a6:"It's built with SEO-friendly foundations (semantic HTML, meta tags, structured data). It does not guarantee search rankings, which depend on many factors beyond the template itself.",
+      q7:"Do I need coding knowledge to use it?", a7:"Basic HTML/CSS familiarity is recommended for advanced changes, but text, images, colors, and book content are editable through documented data files without deep coding knowledge.",
+      q8:"Can I change the colors and fonts?", a8:"Yes — both are controlled centrally (a single CSS variables file for color, a single typography file for fonts), so changes apply site-wide.",
+      q9:"Is this a one-time purchase, or a subscription?", a9:"One-time purchase. $60, paid once — no recurring fee.",
+      q10:"Is the contact form connected to an email service?", a10:"No — it validates input in the browser but requires you to connect it to a form backend (such as Formspree or Netlify Forms) to actually receive submissions."
+    },
+    video: {
+      eyebrow: "See It In Action",
+      title: "Watch the Template Walkthrough",
+      fallback: "Video coming soon — add your file to videos/demo.mp4."
+    },
+    intro: {
+      eyebrow: "Not Just a Nice-Looking Homepage",
+      title: "A Finished Content System, Not a Blank Theme",
+      body: "Most templates give you a homepage and a handful of generic sections, then leave the real thinking to you. Aurelius Library gives you a finished content model built specifically for books, authors, and editorial writing — a warm, archival design language, four working languages, and every page already structured and cross-linked. You're not buying a good-looking UI. You're buying a professional starting point that would otherwise take days to plan and build from zero."
+    },
+    problem: {
+      eyebrow: "Before Aurelius Library",
+      title: "Starting a Literary Website From Scratch Usually Means",
+      p1: "A blank page, with no clear idea what a books, authors, or book-details page should contain",
+      p2: "Hours spent just deciding how many sections a homepage needs, and in what order",
+      p3: "Rebuilding the same card and button styles slightly differently on every page",
+      p4: "Responsive bugs that only show up after the desktop version looks \"done\"",
+      p5: "A site that ends up looking generic — built from the same sections everyone starts with",
+      p6: "No real plan for a second language, so Arabic or RTL becomes a rebuild, not a toggle"
+    },
+    usecases: {
+      eyebrow: "Who It's Built For", title: "Use Cases",
+      u1: { title:"Independent Publisher", body:"Present your catalog with real book profiles — cover, description, format, and reviews — instead of a flat product list." },
+      u2: { title:"Author or Writer", body:"Combine an About page, a bibliography via the Books grid, and a Journal for essays, all in one coherent site." },
+      u3: { title:"Digital or Community Library", body:"Use enhanced book cards — badges, ratings, bookmarking — to present a browsable collection." },
+      u4: { title:"Literary Magazine", body:"An Editor's Picks band, category filters, and author bylines — built for editorial content, not repurposed blog cards." },
+      u5: { title:"Book Club or Reading Community", body:"An Events page ready for reading sessions and author meetups, alongside a book catalog members can browse." },
+      u6: { title:"Bilingual / Arabic Audience", body:"Any of the above, for a market that needs a genuinely native right-to-left Arabic experience." }
+    },
+    compare: {
+      eyebrow: "The Real Difference", title: "Why Start From Scratch?",
+      scratchTitle: "Building From Scratch", templateTitle: "Starting With Aurelius Library",
+      s1:"Start from a blank page with no structure", s2:"Spend time deciding what sections you even need",
+      s3:"Design and build every card and button yourself", s4:"Test and fix responsive behavior page by page",
+      s5:"Build multi-language support as a late, separate project", s6:"Keep visual consistency manually across every new page",
+      t1:"A complete content structure already in place", t2:"Ten pages already built and cross-linked",
+      t3:"One coherent visual system applied everywhere", t4:"Responsive behavior already handled at every breakpoint",
+      t5:"Four languages, including Arabic RTL, wired in from day one", t6:"Faster to customize, faster to launch"
+    },
+    custom: {
+      eyebrow: "Make It Yours", title: "Built to Be Customized",
+      body: "You don't have to start from scratch. Customize the foundation around your own brand — text, images, and colors are all controlled from clearly organized files, not scattered across the code.",
+      tag1:"Text", tag2:"Images", tag3:"Colors", tag4:"Typography", tag5:"Branding", tag6:"Sections", tag7:"CTAs", tag8:"Book Content"
+    },
+    seo: {
+      eyebrow: "Search-Friendly Foundations", title: "Built With SEO Basics Already in Place",
+      s1:"Semantic HTML5 structure", s2:"Logical heading hierarchy on every page",
+      s3:"Meta title & description tags, ready to customize", s4:"Open Graph tags and Schema.org structured data",
+      s5:"Clean, readable URL structure", s6:"Fully responsive layout",
+      note: "Important: this template gives you a technically sound starting point — it does not and cannot guarantee search rankings, which depend on your content, backlinks, and ongoing SEO work."
+    },
+    footer: { livePreview:"Live Preview", faq:"FAQ", buy:"Buy Now", rights:"© 2026 Aurelius Library. All rights reserved." },
+    finalcta: {
+      eyebrow: "Ready When You Are",
+      title: "Stop Rebuilding the Same Structure From Scratch",
+      body: "Ten finished pages, a real book-and-author content system, four built-in languages with genuine Arabic RTL support, and a distinct editorial design — ready to customize around your own project today.",
+      note: "One-time payment. No subscription.",
+      cta: "Get the Template — $60"
+    }
+  },
+  ar: {
+    nav: { features:"المميزات", screenshots:"لقطات الشاشة", pages:"الصفحات", faq:"الأسئلة الشائعة", myTemplates:"قوالبي", buyNow:"اشترِ الآن" },
+    hero: {
+      eyebrow: "قالب HTML بريميم متعدد الأغراض للثقافة والأدب",
+      lede: "قالب مستوحى من طابع Dark Academia، مناسب للمكتبات الرقمية والمجلات الأدبية والمنصات الثقافية ودور النشر — متعدد اللغات بالكامل، يدعم RTL، ومبني بدون أي إطار عمل.",
+      livePreview: "معاينة حية", buyNow: "اشترِ الآن",
+      stat1:"صفحات", stat2:"لغات", stat3:"دعم RTL", stat4:"اعتماديات"
+    },
+    features: {
+      eyebrow:"لماذا Aurelius Library", title:"مبني للعلامات الثقافية والأدبية",
+      lede:"كل ميزة صُممت لهدف واحد: تجربة قراءة ونشر بريميم، مش قالب أعمال عام.",
+      f1:{title:"تعدد اللغات ودعم RTL كامل", body:"الإنجليزية والعربية والفرنسية والصينية مدمجة — بتبديل فوري بدون إعادة تحميل الصفحة."},
+      f2:{title:"نظام تفاصيل كتب قابل لإعادة الاستخدام", body:"صفحة قالب واحدة وملف بيانات واحد يشغّلان عدد غير محدود من الكتب — بدون تعديل HTML."},
+      f3:{title:"هوية Dark Academia", body:"لغة تصميم دافئة وأنيقة وتحريرية — مش شكل SaaS عام."},
+      f4:{title:"تفاعلات دقيقة بريميم", body:"رفعة عند التمرير، ظهور تدريجي، عدادات متحركة، وتوهج خفيف في كل مكان."},
+      f5:{title:"موثّق بالكامل", body:"8 أدلة سهلة للمبتدئين، بما فيها دليل مخصص لتعديل الكتب."},
+      f6:{title:"بدون أي اعتماديات", body:"HTML وCSS وJavaScript خالص. بدون خطوة بناء، بدون إطار عمل، بدون npm install."},
+      f7:{title:"جاهز لتحسين محركات البحث", body:"HTML5 دلالي، وسوم Open Graph، وبيانات Schema.org مدمجة."},
+      f8:{title:"متجاوب بالكامل", body:"يبدو ويعمل بشكل رائع من الموبايل لأكبر شاشة ديسكتوب."}
+    },
+    shots: { eyebrow:"نظرة عن قرب", title:"لقطات الشاشة", viewLive:"شاهد المعاينة الحية الكاملة ←" },
+    pages: {
+      eyebrow:"محتويات القالب", title:"10 صفحات جاهزة بالكامل",
+      lede:"كل صفحة جاهزة فعليًا، مترابطة، ومترجمة — مش مجرد شكل فاضي.",
+      p1:"الرئيسية", p2:"من نحن", p3:"الكتب (شبكة + فلاتر)", p4:"تفاصيل الكتاب (قابلة لإعادة الاستخدام)",
+      p5:"المؤلفون", p6:"المكتبة", p7:"المجلة", p8:"الفعاليات", p9:"تواصل معنا", p10:"صفحة 404"
+    },
+    buy: {
+      eyebrow:"ابدأ اليوم", title:"امتلك Aurelius Library",
+      lede:"شراء واحد، استخدام مدى الحياة لمشروعك، كل الملفات المصدرية، وكل تحديث قادم.",
+      cta:"اشترِ الآن"
+    },
+    faq: {
+      eyebrow:"أسئلة شائعة", title:"الأسئلة الشائعة",
+      q1:"إيه اللي بحصل عليه لما أشتري؟", a1:"قالب Aurelius Library كامل: كل الـ 10 صفحات، الكود المصدري بالكامل (HTML/CSS/JS)، ملفات بيانات الكتب والمؤلفين والترجمة، اللوجو بصيغة SVG، وثمانية أدلة توثيق.",
+      q2:"هل هو متجاوب مع الشاشات؟", a2:"نعم. كل صفحة مبنية عشان تتكيف مع شاشات الديسكتوب والتابلت والموبايل.",
+      q3:"أقدر أعدّل عليه؟", a3:"نعم. الألوان والخطوط والنصوص والصور وأقسام المحتوى كلها مصممة عشان تتعدل — راجع التوثيق المرفق عشان تعرف بالظبط فين تتحكم في كل حاجة.",
+      q4:"أقدر أستخدمه لموقعي الشخصي كمؤلف؟", a4:"نعم — صفحات About وBooks وJournal مع بعض بتشتغل كويس كموقع أدبي شخصي.",
+      q5:"أقدر أستخدمه لموقع تجاري (ناشر، مكتبة، متجر كتب)؟", a5:"نعم، في حدود فئة الترخيص اللي بتشتريها — راجع ملف LICENSE.txt المرفق للشروط الكاملة.",
+      q6:"هل هو متوافق مع تحسين محركات البحث (SEO)؟", a6:"مبني بأساسيات صحيحة لتحسين محركات البحث (HTML دلالي، Meta Tags، بيانات منظمة). لكنه مبيضمنش ترتيب في نتائج البحث، لأن ده بيعتمد على عوامل كتير غير القالب نفسه.",
+      q7:"محتاج أعرف برمجة عشان أستخدمه؟", a7:"معرفة أساسية بـ HTML/CSS مفيدة للتعديلات المتقدمة، لكن النصوص والصور والألوان ومحتوى الكتب كلها قابلة للتعديل من ملفات بيانات موثقة من غير الحاجة لمعرفة برمجية عميقة.",
+      q8:"أقدر أغيّر الألوان والخطوط؟", a8:"نعم — الاتنين متحكم فيهم من مكان مركزي (ملف واحد لمتغيرات الألوان، وملف واحد للخطوط)، فأي تغيير بيطبق على الموقع كله.",
+      q9:"ده شراء لمرة واحدة، ولا اشتراك؟", a9:"شراء لمرة واحدة. 60 دولار، تُدفع مرة واحدة — بدون أي رسوم متكررة.",
+      q10:"هل نموذج التواصل متصل بخدمة إيميل فعلية؟", a10:"لا — بيتحقق من صحة البيانات في المتصفح بس، ومحتاج تربطه بخدمة استقبال نماذج (زي Formspree أو Netlify Forms) عشان تستقبل الرسائل فعليًا."
+    },
+    video: {
+      eyebrow: "شاهد القالب وهو شغال",
+      title: "فيديو استعراض القالب",
+      fallback: "الفيديو هيتضاف قريبًا — حط ملفك في videos/demo.mp4"
+    },
+    intro: {
+      eyebrow: "مش مجرد صفحة رئيسية شكلها حلو",
+      title: "نظام محتوى جاهز بالكامل، مش قالب فاضي",
+      body: "أغلب القوالب بتديك صفحة رئيسية وشوية أقسام عامة، وبتسيبلك التفكير الحقيقي. Aurelius Library بيديك نظام محتوى جاهز ومبني خصيصًا للكتب والمؤلفين والكتابة التحريرية — لغة تصميم دافئة وأرشيفية، أربع لغات شغالة فعليًا، وكل صفحة متربطة ومنظمة بالفعل. أنت مش بتشتري واجهة شكلها حلو بس. أنت بتشتري نقطة بداية احترافية كانت هتاخد أيام تخطيط وبناء من الصفر."
+    },
+    problem: {
+      eyebrow: "قبل Aurelius Library",
+      title: "بناء موقع أدبي من الصفر عادةً بيعني",
+      p1: "صفحة فاضية، من غير فكرة واضحة عن محتوى صفحات الكتب أو المؤلفين أو تفاصيل الكتاب",
+      p2: "ساعات بتضيع بس عشان تقرر كام قسم محتاج في الصفحة الرئيسية وبأي ترتيب",
+      p3: "إعادة بناء نفس تصميم الكروت والأزرار بشكل مختلف شوية في كل صفحة",
+      p4: "مشاكل تجاوب بتظهر بس بعد ما نسخة الديسكتوب تبقى \"خلصت\"",
+      p5: "موقع بينتهي بشكل عام — مبني من نفس الأقسام اللي كل حد بيبدأ بيها",
+      p6: "مفيش خطة حقيقية للغة تانية، فالعربي أو RTL بيبقى إعادة بناء مش مجرد زرار تبديل"
+    },
+    usecases: {
+      eyebrow: "لمين القالب ده", title: "استخدامات القالب",
+      u1: { title:"ناشر مستقل", body:"اعرض كتالوجك بملفات كتب حقيقية — غلاف، وصف، نوع، ومراجعات — بدل قائمة منتجات مسطحة." },
+      u2: { title:"مؤلف أو كاتب", body:"ادمج صفحة من نحن، وسيرة أعمالك عبر شبكة الكتب، ومجلة للمقالات، كل ده في موقع واحد متناسق." },
+      u3: { title:"مكتبة رقمية أو مجتمعية", body:"استخدم كروت الكتب المطوّرة — شارات، تقييمات، حفظ — عشان تعرض مجموعة قابلة للتصفح." },
+      u4: { title:"مجلة أدبية", body:"شريط اختيارات محرر، فلاتر تصنيف، وبيانات مؤلفين — مبنية للمحتوى التحريري مش كروت مدونة معاد استخدامها." },
+      u5: { title:"نادي كتاب أو مجتمع قراءة", body:"صفحة فعاليات جاهزة لجلسات قراءة ولقاءات مؤلفين، جنب كتالوج كتب الأعضاء يقدروا يتصفحوه." },
+      u6: { title:"جمهور عربي/ثنائي اللغة", body:"أي من الاستخدامات فوق، لكن لسوق محتاج تجربة عربية RTL أصيلة فعلًا." }
+    },
+    compare: {
+      eyebrow: "الفرق الحقيقي", title: "ليه تبدأ من الصفر؟",
+      scratchTitle: "البناء من الصفر", templateTitle: "البدء بـ Aurelius Library",
+      s1:"تبدأ من صفحة فاضية من غير أي هيكل", s2:"تضيّع وقت تقرر فيه الأقسام اللي محتاجها أصلًا",
+      s3:"تصمم وتبني كل كارت وزرار بنفسك", s4:"تختبر وتصلح مشاكل التجاوب صفحة صفحة",
+      s5:"تبني دعم تعدد اللغات كمشروع منفصل ومتأخر", s6:"تحافظ على التناسق البصري يدويًا في كل صفحة جديدة",
+      t1:"هيكل محتوى كامل جاهز من الأول", t2:"عشر صفحات مبنية ومترابطة بالفعل",
+      t3:"نظام بصري واحد متناسق مطبق في كل مكان", t4:"سلوك تجاوب متعامل معاه في كل نقطة كسر",
+      t5:"أربع لغات، بما فيها عربي RTL، جاهزة من أول يوم", t6:"أسرع في التخصيص، أسرع في الإطلاق"
+    },
+    custom: {
+      eyebrow: "خليه بتاعك", title: "مبني عشان تتحكم فيه",
+      body: "مش لازم تبدأ من الصفر. عدّل الأساس حسب علامتك التجارية — النصوص والصور والألوان كلها متحكم فيها من ملفات منظمة بوضوح، مش متفرقة في الكود.",
+      tag1:"النصوص", tag2:"الصور", tag3:"الألوان", tag4:"الخطوط", tag5:"الهوية البصرية", tag6:"الأقسام", tag7:"أزرار الدعوة للفعل", tag8:"محتوى الكتب"
+    },
+    seo: {
+      eyebrow: "أساسيات صديقة لمحركات البحث", title: "مبني بأساسيات SEO جاهزة",
+      s1:"هيكل HTML5 دلالي", s2:"تسلسل عناوين منطقي في كل صفحة",
+      s3:"وسوم Meta Title وDescription، جاهزة للتخصيص", s4:"وسوم Open Graph وبيانات Schema.org منظمة",
+      s5:"هيكل روابط نظيف وسهل القراءة", s6:"تصميم متجاوب بالكامل",
+      note: "مهم: القالب ده بيديك أساس تقني سليم — مبيضمنش ترتيب في نتائج البحث، لأن ده بيعتمد على محتواك والروابط الخارجية والعمل المستمر على السيو."
+    },
+    footer: { livePreview:"معاينة حية", faq:"الأسئلة الشائعة", buy:"اشترِ الآن", rights:"© 2026 Aurelius Library. جميع الحقوق محفوظة." },
+    finalcta: {
+      eyebrow: "جاهز لما تكون جاهز",
+      title: "بلاش تبني نفس الهيكل من الصفر تاني",
+      body: "عشر صفحات جاهزة، نظام محتوى حقيقي للكتب والمؤلفين، أربع لغات مدمجة بدعم عربي RTL أصيل، وتصميم تحريري مميز — جاهز تخصصه لمشروعك دلوقتي.",
+      note: "دفعة واحدة. بدون اشتراك.",
+      cta: "احصل على القالب — 60 دولار"
+    }
+  }
+};
+
+function resolvePath(path, obj) {
+  return path.split('.').reduce((acc, key) => (acc && acc[key] !== undefined ? acc[key] : null), obj);
+}
+
+function applyLang(lang) {
+  const dict = SALES_I18N[lang];
+  if (!dict) return;
+  document.getElementById('html-root').setAttribute('lang', lang);
+  document.getElementById('html-root').setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const value = resolvePath(el.getAttribute('data-i18n'), dict);
+    if (value !== null) el.textContent = value;
+  });
+
+  document.querySelectorAll('.lang-toggle button').forEach((btn) => {
+    btn.classList.toggle('is-active', btn.getAttribute('data-lang') === lang);
+  });
+
+  try { localStorage.setItem('aurelius-sales-lang', lang); } catch (e) {}
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  let saved = 'en';
+  try { saved = localStorage.getItem('aurelius-sales-lang') || 'en'; } catch (e) {}
+  applyLang(saved);
+
+  document.querySelectorAll('.lang-toggle button').forEach((btn) => {
+    btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
+  });
+
+  // Video demo: hide the "coming soon" fallback caption once a real
+  // video file (videos/demo.mp4) is detected; keep it visible if the
+  // file is still missing/empty, so the page never looks broken.
+  const demoVideo = document.getElementById('demo-video');
+  const videoFallback = document.getElementById('video-fallback');
+  if (demoVideo && videoFallback) {
+    demoVideo.addEventListener('loadedmetadata', () => videoFallback.classList.add('is-hidden'));
+    demoVideo.addEventListener('error', () => videoFallback.classList.remove('is-hidden'));
+  }
+
+  // scroll reveal
+  const targets = document.querySelectorAll('[data-reveal]');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); }
+      });
+    }, { threshold: 0.12 });
+    targets.forEach((el) => observer.observe(el));
+  } else {
+    targets.forEach((el) => el.classList.add('is-visible'));
+  }
+});
+</script>
+
+</body>
+</html>

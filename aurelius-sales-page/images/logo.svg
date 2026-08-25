@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+
+  <!-- ============================================================
+       AURELIUS LIBRARY — Laurel Emblem Logo
+       Dark Academia palette:
+       #2B1D14 espresso  |  #C9A227 antique gold  |  #EDE4D3 parchment
+  ============================================================ -->
+
+  <defs>
+    <radialGradient id="bgPaper" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#3a2a1c"/>
+      <stop offset="100%" stop-color="#241609"/>
+    </radialGradient>
+
+    <linearGradient id="goldLine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E9C766"/>
+      <stop offset="50%" stop-color="#C9A227"/>
+      <stop offset="100%" stop-color="#9B7A24"/>
+    </linearGradient>
+
+    <path id="topArc" d="M 60,225 A 150,150 0 0 1 340,225" />
+    <path id="bottomArc" d="M 340,275 A 150,150 0 0 1 60,275" />
+
+    <!-- reusable laurel leaf -->
+    <g id="laurelLeaf">
+      <path d="M0,0 C-8,-11 -22,-12 -27,0 C-22,12 -8,11 0,0 Z"
+            fill="none" stroke="url(#goldLine)" stroke-width="2"/>
+      <path d="M-27,0 L-2,0" stroke="url(#goldLine)" stroke-width="1.2"/>
+    </g>
+  </defs>
+
+  <!-- backdrop -->
+  <rect width="400" height="400" fill="#F4EEDF"/>
+  <circle cx="200" cy="200" r="185" fill="url(#bgPaper)"/>
+
+  <!-- outer rings -->
+  <circle cx="200" cy="200" r="184" fill="none" stroke="url(#goldLine)" stroke-width="2"/>
+  <circle cx="200" cy="200" r="172" fill="none" stroke="url(#goldLine)" stroke-width="1.4" opacity="0.85"/>
+
+  <!-- dividers between text arcs -->
+  <g fill="url(#goldLine)">
+    <rect x="56" y="248" width="8" height="8" transform="rotate(45 60 252)"/>
+    <rect x="336" y="248" width="8" height="8" transform="rotate(45 340 252)"/>
+  </g>
+
+  <!-- curved title -->
+  <text font-family="Cinzel, 'Playfair Display', Georgia, serif" font-size="20"
+        letter-spacing="3.2" fill="#EDE4D3" text-anchor="middle">
+    <textPath href="#topArc" startOffset="50%">AURELIUS LIBRARY</textPath>
+  </text>
+
+  <text font-family="Cinzel, 'Playfair Display', Georgia, serif" font-size="12"
+        letter-spacing="5" fill="#C9A227" text-anchor="middle">
+    <textPath href="#bottomArc" startOffset="50%">SINCE MMXXVI</textPath>
+  </text>
+
+  <!-- ============================================================
+       CENTRAL MOTIF — laurel wreath, initial "A" inside
+  ============================================================ -->
+  <g transform="translate(200,205)">
+
+    <!-- monogram -->
+    <text x="0" y="16" font-family="Cinzel, 'Playfair Display', Georgia, serif"
+          font-size="64" fill="#EDE4D3" text-anchor="middle">A</text>
+
+    <!-- left laurel branch -->
+    <g>
+      <path d="M-8,55 C-40,50 -66,30 -76,0 C-84,-26 -78,-54 -60,-74"
+            fill="none" stroke="url(#goldLine)" stroke-width="2.4"/>
+      <use href="#laurelLeaf" transform="translate(-16,52) rotate(20) scale(0.85)"/>
+      <use href="#laurelLeaf" transform="translate(-30,44) rotate(35) scale(0.95)"/>
+      <use href="#laurelLeaf" transform="translate(-46,32) rotate(52) scale(1)"/>
+      <use href="#laurelLeaf" transform="translate(-58,16) rotate(68) scale(1)"/>
+      <use href="#laurelLeaf" transform="translate(-66,-2) rotate(85) scale(0.95)"/>
+      <use href="#laurelLeaf" transform="translate(-68,-22) rotate(102) scale(0.9)"/>
+      <use href="#laurelLeaf" transform="translate(-64,-42) rotate(118) scale(0.85)"/>
+      <use href="#laurelLeaf" transform="translate(-54,-60) rotate(132) scale(0.78)"/>
+    </g>
+
+    <!-- right laurel branch (mirrored) -->
+    <g transform="scale(-1,1)">
+      <path d="M-8,55 C-40,50 -66,30 -76,0 C-84,-26 -78,-54 -60,-74"
+            fill="none" stroke="url(#goldLine)" stroke-width="2.4"/>
+      <use href="#laurelLeaf" transform="translate(-16,52) rotate(20) scale(0.85)"/>
+      <use href="#laurelLeaf" transform="translate(-30,44) rotate(35) scale(0.95)"/>
+      <use href="#laurelLeaf" transform="translate(-46,32) rotate(52) scale(1)"/>
+      <use href="#laurelLeaf" transform="translate(-58,16) rotate(68) scale(1)"/>
+      <use href="#laurelLeaf" transform="translate(-66,-2) rotate(85) scale(0.95)"/>
+      <use href="#laurelLeaf" transform="translate(-68,-22) rotate(102) scale(0.9)"/>
+      <use href="#laurelLeaf" transform="translate(-64,-42) rotate(118) scale(0.85)"/>
+      <use href="#laurelLeaf" transform="translate(-54,-60) rotate(132) scale(0.78)"/>
+    </g>
+
+    <!-- small berries at the base where branches meet -->
+    <circle cx="-6" cy="58" r="3" fill="#C9A227"/>
+    <circle cx="6"  cy="58" r="3" fill="#C9A227"/>
+  </g>
+
+</svg>
